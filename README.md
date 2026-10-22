@@ -6,13 +6,11 @@ A machine learning project that predicts air quality using environmental data.
 
 ## Live Demo
 
-Visit the deployed website here:
+Visit the deployed project here:
 
-**[Air Quality Prediction Website](https://air-quality-prediction-orpin.vercel.app/)**
+[DM Project Website](https://dm-project-1-nine.vercel.app/)
 
-## Project Overview
-
-This project aims to predict air quality and help users understand environmental conditions through a user-friendly web application.
+**Live URL:** https://dm-project-1-nine.vercel.app/
 
 ## Technologies Used
 
