@@ -25,6 +25,4 @@ Visit the deployed project here:
 2. Enter the required environmental data, if prompted.
 3. View the air quality prediction results.
 
-## Live Application
 
-https://air-quality-prediction-orpin.vercel.app/
